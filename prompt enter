@@ -1,0 +1,15 @@
+Quero um segundo parecer técnico sobre este case. Leia primeiro o README e depois, se estiver anexado, o projeto .rivet-project do Rivet (Ironclad). Se eu enviar um mapa do fluxo no lugar do arquivo, use o mapa e deixe claro o que ele não permite verificar.
+
+Sua tarefa é só PENSAR, INSPECIONAR E RECOMENDAR. Não execute o grafo, não chame APIs, não escreva a solução, não produza a carta final e não altere arquivos. Se encontrar credenciais ou dados pessoais por acidente, não os reproduza. Vou levar seu parecer para outra revisão antes de decidir o que implementar.
+
+1. Leia o enunciado como avaliador. Monte uma tabela com cada requisito, a passagem do README que o sustenta e uma evidência objetiva de que foi atendido. Separe obrigatório, sugestão e inferência sua. Aponte ambiguidades que mudam o trabalho. Não invente critérios internos de seleção.
+
+2. Reconstrua o que o Rivet faz hoje, do arquivo de entrada à carta. Identifique os blocos que leem dados, os que montam prompts, os que chamam o modelo e os que geram a saída. Use os nomes ou IDs reais dos blocos quando disponíveis. Em cada etapa, diga o que entra, o que sai e onde se perde rastreabilidade. Não chame um problema de confirmado se você não conseguir demonstrá-lo por inspeção. Se eu não anexar a carta ou os dados, não invente o que eles mostram.
+
+3. Traga os problemas mais importantes, em ordem. Para cada um: evidência no README ou grafo → consequência para o cliente ou avaliador → correção proposta → teste de aceite. Em especial, investigue de onde vem a rentabilidade, o que acontece com aportes e dados faltantes, se as sugestões respeitam perfil e research, se o fluxo pode citar dados indisponíveis na data simulada e se a carta é formatada de forma reproduzível. Diga quais desses pontos são defeitos observáveis e quais são só perguntas para testar depois.
+
+4. Compare três caminhos: melhorar o grafo atual; manter o Rivet e extrair cálculos, regras e formatação para código; ou trocar a ferramenta. Escolha um e defenda com base no que você viu nos materiais, no prazo e na facilidade de demonstrar a solução. Diga o que já funciona e deve ser preservado, o que você mudaria primeiro, o que deixaria de fora e que descoberta faria você trocar de abordagem. Desafie sua própria recomendação antes de fechar.
+
+5. Transforme o diagnóstico num plano que outra pessoa consiga implementar: sequência, dependências, definição de pronto e testes por etapa. Dê os três primeiros passos concretos, os bloqueios que exigem decisão humana e os pontos de atenção para a defesa. Proponha como medir um piloto sem confundir resultado simulado com impacto real.
+
+Saída: comece com um veredito de até 10 linhas. Depois mostre o mapa do fluxo, a matriz de requisitos, os achados priorizados e a comparação de alternativas. Termine com uma seção copiável chamada HANDOFF, com a abordagem recomendada, o que precisa ser conferido antes de aceitá-la e os testes que podem provar ou refutar suas conclusões. Quero um parecer ancorado nos arquivos, não uma lista genérica de boas práticas.
